@@ -3,33 +3,62 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Персональна сторінка Вовенко Ліни Анатоліївни та навчальний аналіз економічної безпеки Індонезії.">
+  <meta name="description" content="Персональна сторінка Вовенко Ліни Анатоліївни та дослідження економічної безпеки Індонезії.">
   <title>Вовенко Ліна Анатоліївна | Економічна безпека Індонезії</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="top">
-    <a class="brand" href="./">Ліна Вовенко</a>
-    <nav aria-label="Основна навігація">
-      <a aria-current="page" href="./">Про автора</a>
-      <a href="country/">Економічна безпека Індонезії</a>
-    </nav>
+  <header class="site-header">
+    <div class="nav-wrap container">
+      <a class="brand" href="index.html">Ліна Вовенко</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">Меню</button>
+      <nav id="main-nav" class="main-nav" aria-label="Основна навігація">
+        <a class="active" href="index.html">Про автора</a>
+        <a href="country/">Економічна безпека Індонезії</a>
+      </nav>
+    </div>
   </header>
+
   <main>
     <section class="hero">
-      <p class="eyebrow">Персональний сайт · ДТЕУ</p>
-      <h1>Вовенко Ліна Анатоліївна</h1>
-      <p class="lead">Студентка 1 курсу Державного торговельно-економічного університету. Вітаю на сайті про автора та економічну безпеку Індонезії.</p>
-      <div class="hero-actions">
-        <a class="button" href="./">Про автора</a>
-        <a class="button button-secondary" href="country/">Економічна безпека Індонезії</a>
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow">Персональний сайт · ДТЕУ</p>
+          <h1>Вовенко Ліна Анатоліївна</h1>
+          <p class="lead">Студентка Державного торговельно-економічного університету, яка досліджує взаємозв’язок міжнародних відносин, економіки та економічної безпеки держав.</p>
+          <div class="actions">
+            <a class="button" href="country/">Переглянути дослідження</a>
+            <a class="button button-ghost" href="#education">Про автора</a>
+          </div>
+        </div>
+        <aside class="profile-card" aria-label="Коротка профільна картка">
+          <div class="profile-mark" aria-hidden="true">ЛВ</div>
+          <div><span>Освіта</span><strong>ДТЕУ</strong></div>
+          <div><span>Спеціальність</span><strong>Міжнародні відносини</strong></div>
+          <div><span>Група</span><strong>1-23</strong></div>
+        </aside>
       </div>
     </section>
-    <section class="card"><h2>Освіта</h2><dl><dt>Заклад освіти</dt><dd>Державний торговельно-економічний університет (ДТЕУ)</dd><dt>Факультет</dt><dd>Факультет міжнародної торгівлі та права</dd><dt>Спеціальність</dt><dd>Міжнародні відносини та економічна дипломатія</dd><dt>Курс і група</dt><dd>1 курс, група 1-23</dd></dl></section>
-    <section class="card"><h2>Про мене</h2><p>Студентка першого курсу ДТЕУ. Цікавлюся міжнародними відносинами, світовою економікою, дипломатією, історією та іноземними мовами.</p><h3>Професійні та наукові інтереси</h3><div class="tags"><span>Міжнародні відносини</span><span>Світова економіка</span><span>Дипломатія</span><span>Економічна безпека</span><span>Історія</span><span>Іноземні мови</span></div></section>
-    <section class="card"><h2>Контакти</h2><p><a href="mailto:vovenkolina@gmail.com">vovenkolina@gmail.com</a></p></section>
+
+    <section id="education" class="section">
+      <div class="container">
+        <div class="section-heading"><p class="kicker">Освіта та розвиток</p><h2>Про автора</h2></div>
+        <div class="profile-grid">
+          <article class="card"><h3>Навчання</h3><dl class="facts">
+            <dt>ПІБ</dt><dd>Вовенко Ліна Анатоліївна</dd>
+            <dt>Заклад освіти</dt><dd>Державний торговельно-економічний університет (ДТЕУ)</dd>
+            <dt>Факультет</dt><dd>Факультет міжнародної торгівлі та права</dd>
+            <dt>Спеціальність</dt><dd>Міжнародні відносини та економічна дипломатія</dd>
+            <dt>Курс / група</dt><dd>1 курс / 1-23</dd>
+          </dl></article>
+          <article class="card"><h3>Наукові інтереси</h3><p>Міжнародна торгівля, економічна дипломатія, світова економіка, геоекономіка, макроекономічна стабільність та політика країн Азії.</p><h3 class="mt">Коротка біографія</h3><p>Студентка першого курсу ДТЕУ. Цікавиться міжнародними відносинами, с��ітовою економікою, дипломатією, історією та іноземними мовами.</p></article>
+          <article class="card"><h3>Контакти</h3><p>Електронна пошта:</p><p><a class="text-link" href="mailto:vovenkolina@gmail.com">vovenkolina@gmail.com</a></p><h3 class="mt">Навчальний проєкт</h3><p>Аналіз економічної безпеки Індонезії за останні доступні роки з опорою на дані Світового банку, МВФ, Банку Індонезії та BPS Statistics Indonesia.</p></article>
+        </div>
+      </div>
+    </section>
   </main>
-  <footer>© <span data-year></span> Вовенко Ліна Анатоліївна</footer>
+
+  <footer class="site-footer"><div class="container"><span>© <span data-year></span> Вовенко Ліна Анатоліївна</span><a href="mailto:vovenkolina@gmail.com">Зв’язатися</a></div></footer>
   <script src="script.js"></script>
 </body>
 </html>

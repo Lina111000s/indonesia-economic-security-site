@@ -1,72 +1,21 @@
-document.querySelectorAll('[data-year], #year').forEach((el) => {
-  el.textContent = new Date().getFullYear();
-});
+document.querySelectorAll('[data-year], #year').forEach(el=>el.textContent=new Date().getFullYear());
+const menu=document.querySelector('.menu-toggle');
+const nav=document.querySelector('.main-nav');
+if(menu&&nav){menu.addEventListener('click',()=>{const open=nav.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));});}
 
-const years = ['2015', '2016', '2017', '2018', '2019', '2020', '2021', '2022', '2023', '2024'];
-const growth = [4.9, 5.0, 5.1, 5.2, 5.0, -2.1, 3.7, 5.3, 5.0, 5.0];
-const inflation = [3.4, 3.5, 3.8, 3.2, 2.7, 1.7, 1.9, 5.9, 3.7, 2.3];
-const unemployment = [6.2, 5.6, 5.5, 5.3, 5.3, 7.1, 6.5, 5.9, 5.4, 4.9];
+const years=['2015','2016','2017','2018','2019','2020','2021','2022','2023','2024'];
+const growth=[4.88,5.03,5.07,5.17,5.02,-2.07,3.70,5.31,5.05,5.03];
+const inflation=[3.53,3.53,3.81,3.27,2.82,2.07,1.56,4.21,3.67,2.30];
+const unemployment=[6.18,5.61,5.50,5.34,5.28,6.46,6.49,5.86,5.32,4.82];
 
-function showChartError(canvasId, message) {
-  const canvas = document.getElementById(canvasId);
-  if (!canvas) return;
-  const notice = document.createElement('p');
-  notice.className = 'chart-fallback';
-  notice.textContent = message;
-  canvas.replaceWith(notice);
+function fallback(canvas,message){canvas.insertAdjacentHTML('afterend','<p class="chart-fallback">'+message+'</p>');canvas.remove();}
+const chartDefaults={responsive:true,maintainAspectRatio:false,interaction:{mode:'index',intersect:false},plugins:{legend:{position:'bottom',labels:{boxWidth:12}}}};
+
+if(document.getElementById('gdpChart')){
+  if(typeof Chart==='undefined'){fallback(document.getElementById('gdpChart'),'Графік тимчасово недоступний. Перевірте підключення до мережі.');}
+  else{new Chart(document.getElementById('gdpChart'),{type:'line',data:{labels:years,datasets:[{label:'Зростання ВВП, %',data:growth,borderColor:'#245b8f',backgroundColor:'rgba(36,91,143,.13)',fill:true,tension:.28,pointRadius:3}]},options:{...chartDefaults,scales:{y:{title:{display:true,text:'%'},grid:{color:'#e7edf4'}}}}});}
 }
-
-const chartConfigs = [
-  {
-    id: 'gdpChart',
-    config: {
-      type: 'line',
-      data: {
-        labels: years,
-        datasets: [{
-          label: 'Зростання реального ВВП, %',
-          data: growth,
-          borderColor: '#153c67',
-          backgroundColor: 'rgba(36, 91, 143, .12)',
-          fill: true,
-          tension: 0.25
-        }]
-      },
-      options: {
-        responsive: true,
-        maintainAspectRatio: false,
-        plugins: { legend: { position: 'bottom' } },
-        scales: { y: { title: { display: true, text: '%' } } }
-      }
-    }
-  },
-  {
-    id: 'macroChart',
-    config: {
-      type: 'bar',
-      data: {
-        labels: years,
-        datasets: [
-          { label: 'Інфляція, %', data: inflation, backgroundColor: '#2c6e9f' },
-          { label: 'Безробіття, %', data: unemployment, backgroundColor: '#9ab8d2' }
-        ]
-      },
-      options: {
-        responsive: true,
-        maintainAspectRatio: false,
-        plugins: { legend: { position: 'bottom' } },
-        scales: { y: { title: { display: true, text: '%' } } }
-      }
-    }
-  }
-];
-
-chartConfigs.forEach(({ id, config }) => {
-  const canvas = document.getElementById(id);
-  if (!canvas) return;
-  if (typeof Chart === 'undefined') {
-    showChartError(id, 'Графік тимчасово недоступний. Перевірте підключення до інтернету та оновіть сторінку.');
-    return;
-  }
-  new Chart(canvas, config);
-});
+if(document.getElementById('macroChart')){
+  if(typeof Chart==='undefined'){fallback(document.getElementById('macroChart'),'Графік тимчасово недоступний. Перевірте підключення до мережі.');}
+  else{new Chart(document.getElementById('macroChart'),{type:'bar',data:{labels:years,datasets:[{label:'Інфляція, %',data:inflation,backgroundColor:'#245b8f',borderRadius:4},{label:'Безробіття, %',data:unemployment,backgroundColor:'#9ab8d2',borderRadius:4}]},options:{...chartDefaults,scales:{y:{beginAtZero:true,title:{display:true,text:'%'},grid:{color:'#e7edf4'}}}}});}
+}
