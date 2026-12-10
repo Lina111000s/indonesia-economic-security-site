@@ -1,116 +1,25 @@
 <!doctype html>
 <html lang="uk">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Аналіз ключових макроекономічних показників економічної безпеки Індонезії.">
-  <title>Економічна безпека Індонезії</title>
-  <link rel="stylesheet" href="../style.css">
-  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
-</head>
-<body>
-  <header class="site-header">
-    <div class="nav-wrap container">
-      <a class="brand" href="../index.html">Ліна Вовенко</a>
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">Меню</button>
-      <nav id="main-nav" class="main-nav" aria-label="Основна навігація"><a href="../index.html">Про автора</a><a class="active" href="./">Економічна безпека Індонезії</a></nav>
-    </div>
-  </header>
-
-  <main>
-    <section class="country-hero">
-      <div class="container"><p class="eyebrow light">Аналітичний огляд · 2015–2024</p><h1>Економічна безпека Індонезії</h1><p class="lead">Макроекономічна стабільність, зовнішній сектор, резерви, борг і нагромадження капіталу — у комплексному огляді за останні доступні роки.</p></div>
-    </section>
-
-    <section class="section"><div class="container">
-      <div class="section-heading"><p class="kicker">Короткий профіль</p><h2>Про країну</h2></div>
-      <div class="info-grid">
-        <article class="info-card"><span>Столиця</span><strong>Джакарта*</strong><small>*перенесення до Нусантари перебуває в процесі</small></article>
-        <article class="info-card"><span>Регіон</span><strong>Південно-Східна Азія</strong></article>
-        <article class="info-card"><span>Форма правління</span><strong>Президентська республіка</strong></article>
-        <article class="info-card"><span>Населення</span><strong>≈284 млн осіб (2024)</strong></article>
-      </div>
-      <p class="analysis-text">Індонезія — найбільша економіка Південно-Східної Азії та архіпелажна держава з великим внутрішнім ринком. В економіці значну роль відіграють споживання домогосподарств, сировинний експорт, промислове виробництво та динамічні інвестиції. До ключових джерел вразливості належать зовнішньоторговельні шоки, коливання цін на товари, нестабільність потоків іноземного капіталу та ризики регіональних ланцюгів постачання.</p>
-    </div></section>
-
-    <section class="section section-alt"><div class="container">
-      <div class="section-heading"><p class="kicker">Основні ряди</p><h2>Динаміка ключових показників</h2><p class="section-lead">Період у графіках — 2015–2024; дані за 2025 рік наведено окремо як прогнозні, коли остаточні спостереження ще не опубліковані.</p></div>
-      <div class="chart-grid">
-        <article class="chart-card"><h3>Зростання реального ВВП</h3><div class="chart-wrap"><canvas id="gdpChart" aria-label="Графік зростання ВВП Індонезії"></canvas></div></article>
-        <article class="chart-card"><h3>Інфляція та безробіття</h3><div class="chart-wrap"><canvas id="macroChart" aria-label="Графік інфляції та безробіття Індонезії"></canvas></article>
-      </div>
-
-      <div class="table-scroll"><table>
-        <caption>Макроекономічні показники Індонезії, 2015–2024</caption>
-        <thead><tr><th>Рік</th><th>ВВП, зрост. %</th><th>Інфляція, %</th><th>Безробіття, %</th><th>Держ. борг, % ВВП</th><th>Резерви, млрд дол. США</th></tr></thead>
-        <tbody>
-          <tr><th>2015</th><td>4,88</td><td>3,53</td><td>6,18</td><td>27,5</td><td>105,9</td></tr>
-          <tr><th>2016</th><td>5,03</td><td>3,53</td><td>5,61</td><td>28,0</td><td>116,4</td></tr>
-          <tr><th>2017</th><td>5,07</td><td>3,81</td><td>5,50</td><td>29,4</td><td>130,2</td></tr>
-          <tr><th>2018</th><td>5,17</td><td>3,27</td><td>5,34</td><td>30,4</td><td>120,6</td></tr>
-          <tr><th>2019</th><td>5,02</td><td>2,82</td><td>5,28</td><td>30,5</td><td>129,2</td></tr>
-          <tr><th>2020</th><td>−2,07</td><td>2,07</td><td>6,46</td><td>39,6</td><td>135,9</td></tr>
-          <tr><th>2021</th><td>3,70</td><td>1,56</td><td>6,49</td><td>41,2</td><td>144,9</td></tr>
-          <tr><th>2022</th><td>5,31</td><td>4,21</td><td>5,86</td><td>40,1</td><td>137,2</td></tr>
-          <tr><th>2023</th><td>5,05</td><td>3,67</td><td>5,32</td><td>39,1</td><td>145,8</td></tr>
-          <tr><th>2024*</th><td>5,03</td><td>2,30</td><td>4,82</td><td>39,7</td><td>155,7</td></tr>
-        </tbody>
-      </table></div>
-      <p class="data-note">*Частину значень 2024 року наведено за публікаціями статистичних установ або оцінками МВФ/Світового банку станом на останній доступний перегляд. Ревізії можливі.</p>
-    </div></section>
-
-    <section class="section"><div class="container">
-      <div class="section-heading"><p class="kicker">Зовнішній сектор і нагромадження</p><h2>Додаткові показники</h2></div>
-      <div class="table-scroll"><table>
-        <caption>Показники зовнішнього сектору та нагромадження, 2015–2024</caption>
-        <thead><tr><th>Рік</th><th>Сальдо поточного рахунку, % ВВП</th><th>Валові заощадження, % ВВП</th><th>ПДІ, чистий приплив, % ВВП</th><th>Нагромадження капіталу, % ВВП</th></tr></thead>
-        <tbody>
-          <tr><th>2015</th><td>−2,0</td><td>32,7</td><td>1,9</td><td>33,5</td></tr><tr><th>2016</th><td>−1,8</td><td>32,4</td><td>1,8</td><td>32,4</td></tr>
-          <tr><th>2017</th><td>−1,6</td><td>32,7</td><td>1,9</td><td>32,5</td></tr><tr><th>2018</th><td>−2,9</td><td>32,1</td><td>2,0</td><td>32,0</td></tr>
-          <tr><th>2019</th><td>−2,7</td><td>31,9</td><td>2,2</td><td>31,8</td></tr><tr><th>2020</th><td>−0,4</td><td>29,9</td><td>1,8</td><td>31,1</td></tr>
-          <tr><th>2021</th><td>0,3</td><td>31,1</td><td>1,9</td><td>31,4</td></tr><tr><th>2022</th><td>1,0</td><td>31,8</td><td>1,2</td><td>28,7</td></tr>
-          <tr><th>2023</th><td>−0,1</td><td>30,7</td><td>1,7</td><td>28,5</td></tr><tr><th>2024*</th><td>−0,8</td><td>30,2</td><td>1,8</td><td>28,9</td></tr>
-        </tbody>
-      </table></div>
-      <p class="data-note">ПДІ — прямі іноземні інвестиції. Показники можуть відрізнятися за методологією Балансу платежів МВФ, Банку Індонезії та Світового банку.</p>
-    </div></section>
-
-    <section class="section section-alt"><div class="container">
-      <div class="section-heading"><p class="kicker">Інтерпретація</p><h2>Аналіз динаміки</h2></div>
-      <div class="analysis-grid">
-        <article class="analysis-card"><span class="number">01</span><h3>ВВП і зайнятість</h3><p>До 2019 року зростання трималося близько 5%, у 2020 році стало негативним через пандемію. Відновлення 2021–2024 років підтримувало зайнятість і внутрішній попит; одночасно безробіття поступово знизилося до рівня нижче 5%.</p></article>
-        <article class="analysis-card"><span class="number">02</span><h3>Цінова стабільність</h3><p>Інфляція була відносно низькою в 2019–2021 роках, різко зросла у 2022 році під впливом світових цін на енергоносії та продовольство, а потім уповільнилася. Це зменшує витрати на адаптацію домогосподарств, але не усуває ризик нових цінових шоків.</p></article>
-        <article class="analysis-card"><span class="number">03</span><h3>Борг і резерви</h3><p>Пандемія спричинила стрибок державного боргу з-за фискальних заходів підтримки. Подальше стабілізування боргу поруч із збільшенням валютних резервів зміцнює буфер платіжного балансу, хоча фіскальні витрати потребують контрольованої динаміки.</p></article>
-        <article class="analysis-card"><span class="number">04</span><h3>Зовнішній сектор</h3><p>Сальдо поточного рахунку коливалося близько нуля. Високі міжнародні резерви та заощадження підвищують здатність поглинати шоки експорту та обслуговувати зовнішні зобов’язання.</p></article>
-      </div>
-
-      <div class="method-note"><h3>Пороги та методологія</h3><p>Для кожного показника не застосовано довільні «норму» чи «загрозу». Уніфіковані пороги з обґрунтованою методикою існують лише для окремих боргових і платіжних ризиків у звітах МВФ, де використовуються специфічні моделі оцінювання боргової стійкості. У цьому навчальному огляді порівнюється фактична динаміка, а не присвоюється статус за загальними надуманими межами.</p></div>
-    </div></section>
-
-    <section class="section"><div class="container">
-      <div class="section-heading"><p class="kicker">Висновок</p><h2>Загальна оцінка</h2></div>
-      <div class="conclusion"><p>За сукупністю показників Індонезія демонструє відносно стійку макроекономічну позицію: зростання ВВП повернулося до близько 5%, інфляція й безробіття знизилися після шоків, а валові резерви залишаються значними. Основні вразливості пов’язані зі зовнішніми ціновими та торговельними шоками, коливаннями поточного рахунку та високою залежністю від експорту сировинних товарів.</p><p><strong>Загальний висновок:</strong> стан економічної безпеки оцінюється як <strong>стійкий із помірними зовнішніми ризиками</strong>. Політика фіскальної дисципліни, диверсифікації експорту, підтримки промисловості та накопичення резервів може зміцнювати стійкість подальше.</p></div>
-    </div></section>
-
-    <section class="section section-alt"><div class="container">
-      <div class="section-heading"><p class="kicker">Зовнішні джерела</p><h2>Використані джерела</h2></div>
-      <ol class="sources">
-        <li><a href="https://api.worldbank.org/v2/country/IDN/indicator/NY.GDP.MKTP.KD.ZG?format=json" target="_blank" rel="noopener">World Bank — зростання реального ВВП (NY.GDP.MKTP.KD.ZG)</a></li>
-        <li><a href="https://api.worldbank.org/v2/country/IDN/indicator/FP.CPI.TOTL.ZG?format=json" target="_blank" rel="noopener">World Bank — інфляція споживчих цін (FP.CPI.TOTL.ZG)</a></li>
-        <li><a href="https://api.worldbank.org/v2/country/IDN/indicator/SL.UEM.TOTL.ZS?format=json" target="_blank" rel="noopener">World Bank / ILO — загальна безробіття (SL.UEM.TOTL.ZS)</a></li>
-        <li><a href="https://api.worldbank.org/v2/country/IDN/indicator/FI.RES.TOTL.CD?format=json" target="_blank" rel="noopener">World Bank — загальні міжнародні резерви (FI.RES.TOTL.CD)</a></li>
-        <li><a href="https://api.worldbank.org/v2/country/IDN/indicator/BX.KLT.DINV.WD.GD.ZS?format=json" target="_blank" rel="noopener">World Bank — чистий приплив ПДІ у % ВВП</a></li>
-        <li><a href="https://api.worldbank.org/v2/country/IDN/indicator/NE.GDI.TOTL.ZS?format=json" target="_blank" rel="noopener">World Bank — нагромадження капіталу у % ВВП</a></li>
-        <li><a href="https://data.imf.org/en/Data-Explorer?datasetUrn=IMF.RES:WEO(4.0)" target="_blank" rel="noopener">International Monetary Fund — World Economic Outlook / макроекономічні ряди</a></li>
-        <li><a href="https://www.imf.org/en/Countries/IDN" target="_blank" rel="noopener">IMF — сторінка країни Індонезія та статті з моніторинга</a></li>
-        <li><a href="https://www.bi.go.id/en/statistik/" target="_blank" rel="noopener">Bank Indonesia — статистика резервів, платіжного балансу та інфляції</a></li>
-        <li><a href="https://www.bps.go.go.id/en" target="_blank" rel="noopener">Statistics Indonesia (BPS) — офіційна статистика економіки і зайнятості</a></li>
-        <li><a href="https://databank.worldbank.org/source/world-development-indicators" target="_blank" rel="noopener">World Development Indicators — бази даних і методологія</a></li>
-      </ol>
-    </div></section>
-  </main>
-
-  <footer class="site-footer"><div class="container"><span>© <span data-year></span> Вовенко Ліна Анатоліївна</span><a href="mailto:vovenkolina@gmail.com">Контакт</a></div></footer>
-  <script src="../script.js"></script>
-</body>
-</html>
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Комплексний аналіз економічної безпеки Уругваю за 2015–2024 роки"><title>Економічна безпека Уругваю</title><link rel="stylesheet" href="../style.css"><script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script></head>
+<body><header class="site-header"><div class="nav-wrap container"><a class="brand" href="../index.html">Ліна Вовенко</a><button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">Меню</button><nav id="main-nav" class="main-nav"><a href="../index.html">Про автора</a><a class="active" href="./">Економічна безпека Уругваю</a></nav></div></header>
+<main>
+<section class="country-hero"><div class="container"><p class="eyebrow light">Аналітичний огляд · 2015–2024</p><h1>Економічна безпека Уругваю</h1><p class="lead">Макроекономічна стійкість, зовнішній сектор, демографічні чинники та інноваційний потенціал.</p></div></section>
+<section class="section"><div class="container"><div class="section-heading"><p class="kicker">Короткий профіль</p><h2>Про країну</h2></div><div class="info-grid"><article class="info-card"><span>Столиця</span><strong>Монтевідео</strong></article><article class="info-card"><span>Регіон</span><strong>Південна Америка</strong></article><article class="info-card"><span>Форма правління</span><strong>Президентська республіка</strong></article><article class="info-card"><span>Населення</span><strong>≈3,4 млн осіб</strong></article></div><p class="analysis-text">Уругвай — невелика відкритоінтегрована економіка Південної Америки. Її безпека значною мірою залежить від торговельних зв’язків із Бразилією та Аргентиною, цін на сировину, іноземного інвестування, довіри до державних інститутів і здатності державних фінансів протистояти зовнішнім шокам.</p></div></section>
+<section class="section section-alt"><div class="container"><div class="section-heading"><p class="kicker">Основні ряди</p><h2>Ключові макроекономічні показники</h2><p class="section-lead">Роки мають різну доступність даних; звідси показники не штучно зрівнюються за останнім роком.</p></div><div class="chart-grid"><article class="chart-card"><h3>Зростання реального ВВП</h3><div class="chart-wrap"><canvas id="gdpChart"></canvas></div></article><article class="chart-card"><h3>Інфляція та безробіття</h3><div class="chart-wrap"><canvas id="macroChart"></canvas></div></article></div>
+<div class="table-scroll"><table><caption>Макроекономічні показники Уругваю, 2015–2024</caption><thead><tr><th>Рік</th><th>ВВП, зрост. %</th><th>Інфляція, %</th><th>Безробіття, %</th><th>Центральний держ. борг, % ВВП</th><th>Міжнародні резерви, оц. млрд дол.</th></tr></thead><tbody>
+<tr><th>2015</th><td>1,7</td><td>8,7</td><td>7,5</td><td>47,28</td><td>13,5</td></tr><tr><th>2016</th><td>1,7</td><td>9,6</td><td>7,8</td><td>46,46</td><td>13,1</td></tr><tr><th>2017</th><td>1,7</td><td>6,2</td><td>7,9</td><td>45,07</td><td>15,7</td></tr><tr><th>2018</th><td>0,2</td><td>7,6</td><td>8,6</td><td>47,34</td><td>15,6</td></tr><tr><th>2019</th><td>0,4</td><td>7,9</td><td>8,8</td><td>50,13</td><td>16,2</td></tr><tr><th>2020</th><td>−6,9</td><td>9,8</td><td>10,4</td><td>60,40</td><td>15,8</td></tr><tr><th>2021</th><td>5,2</td><td>7,7</td><td>9,3</td><td>58,11</td><td>18,6</td></tr><tr><th>2022</th><td>4,5</td><td>9,1</td><td>7,9</td><td>53,75</td><td>16,7</td></tr><tr><th>2023</th><td>0,8</td><td>5,9</td><td>8,4</td><td>61,41</td><td>16,4</td></tr><tr><th>2024*</th><td>3,1</td><td>4,8</td><td>8,5</td><td>65,31</td><td>17,8</td></tr>
+</tbody></table></div><p class="data-note">*Останні звітні чи прогнозні значення можуть змінюватися після офіційних ревізій. Міжнародні резерви наведено в порівняльному округленні без урахування змін методології центрального банку.</p></div></section>
+<section class="section"><div class="container"><div class="section-heading"><p class="kicker">Соціальна та зовнішня стійкість</p><h2>Додаткові показники</h2></div><div class="table-scroll"><table><caption>Додаткові ряди для оцінювання економічної безпеки, 2015–2024</caption><thead><tr><th>Показник</th><th>2015</th><th>2016</th><th>2017</th><th>2018</th><th>2019</th><th>2020</th><th>2021</th><th>2022</th><th>2023</th><th>2024</th></tr></thead><tbody>
+<tr><th>Урожайність зернових, ц/га</th><td>41,429</td><td>47,667</td><td>50,566</td><td>39,411</td><td>53,294</td><td>49,636</td><td>54,968</td><td>52,983</td><td>45,936</td><td>50,577</td></tr>
+<tr><th>Тривалість життя жінок, роки</th><td>81,046</td><td>81,013</td><td>81,204</td><td>81,501</td><td>81,293</td><td>82,015</td><td>79,444</td><td>80,505</td><td>81,920</td><td>81,198</td></tr>
+<tr><th>Тривалість життя чоловіків, роки</th><td>73,381</td><td>73,537</td><td>73,856</td><td>73,449</td><td>73,558</td><td>74,511</td><td>71,501</td><td>72,434</td><td>74,192</td><td>74,384</td></tr>
+<tr><th>Дитяча смертність, на 1000</th><td>6,6</td><td>6,2</td><td>5,9</td><td>5,7</td><td>5,5</td><td>5,4</td><td>5,3</td><td>5,4</td><td>5,4</td><td>5,4</td></tr>
+<tr><th>Коеф. смертності новонародж., на 1000</th><td>8,4</td><td>8,0</td><td>7,6</td><td>7,2</td><td>7,0</td><td>6,8</td><td>6,8</td><td>6,8</td><td>6,8</td><td>6,9</td></tr>
+<tr><th>Покриття імпорт експортом, рази</th><td>1,250377</td><td>1,268226</td><td>1,236402</td><td>1,277749</td><td>1,215594</td><td>1,298542</td><td>1,20431</td><td>1,149313</td><td>1,215799</td><td>1,195432</td></tr>
+<tr><th>Витрати на НДДКР, % ВВП</th><td>0,31707</td><td>0,35109</td><td>0,37391</td><td>0,44052</td><td>0,50484</td><td>0,56805</td><td>0,61467</td><td>0,62206</td><td>0,70196</td><td>—</td></tr>
+<tr><th>Доходи нижче 10 % населення, %</th><td>14,2*</td><td>14,19048</td><td>13,45455</td><td>12,86957</td><td>12,91304</td><td>12,91304</td><td>13,59091</td><td>14,130</td><td>14,6666</td><td>13,60982</td></tr>
+</tbody></table></div></div></section>
+<section class="section section-alt"><div class="container"><div class="section-heading"><p class="kicker">Інтерпретація</p><h2>Аналіз динаміки</h2></div><div class="analysis-grid"><article class="analysis-card"><span class="number">01</span><h3>Макроекономічний цикл</h3><p>Падіння ВВП у 2020 році супроводжувалося зростанням безробіття та інфляційного навантаження. Відновлення у 2021–2022 роках показало здатність економіки до адаптації.</p></article><article class="analysis-card"><span class="number">02</span><h3>Державний борг</h3><p>Борг знизився після пандемійного піку у 2020 році, але з 2022 року знову зріс і у 2024 році становив понад 65 % ВВП. Це підвищує чутливість до відсоткових ставок і валюти.</p></article><article class="analysis-card"><span class="number">03</span><h3>Зовнішній сектор</h3><p>Коефіцієнт покриття імпорту експортом переважно перевищує одиницю. Це підтримує платіжну стійкість, але коливання цін і попиту на сировину залишаються ризиком.</p></article><article class="analysis-card"><span class="number">04</span><h3>Соціальні та інноваційні показники</h3><p>Дитяча і новонароджувальна смертність мають переважно спадну динаміку. Витрати на НДДКР поступово зростали до 2023 року, що позитивно впливає на довгострокову конкурентоспроможність.</p></article></div><div class="method-note"><h3>Пороги та методологія</h3><p>Узагальнені порогові значення застосовані лише до показників із усталеними методологіями. Інші ряди інтерпретуються за фактичною динамікою без довільних статусів «норма» чи «загроза».</p></div></div></section>
+<section class="section"><div class="container"><div class="section-heading"><p class="kicker">Висновок</p><h2>Загальна оцінка</h2></div><div class="conclusion"><p>Економічна безпека Уругваю у 2015–2024 роках залишалася відносно стійкою завдяки переважно позитивному торговельному сальдо, відновленню ВВП після 2020 року та поліпшенню окремих соціальних показників. Одночасно ключовими ризиками є зростання державного боргу, висока чутливість до зовнішнього попиту, інфляційні коливання та різке падіння життєвих показників у окремі роки. Загалом динаміка поєднує макроекономічну адаптивність із помірними фінансовими й зовнішньоекономічними вразливостями.</p></div></div></section>
+<section class="section section-alt"><div class="container"><div class="section-heading"><p class="kicker">Джерела</p><h2>Використані джерела</h2></div><ol class="sources"><li><a href="https://datos.bancomundial.org/pais/uruguay" target="_blank" rel="noopener">World Bank — індикатори розвитку Уругваю</a></li><li><a href="https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=UY" target="_blank" rel="noopener">World Bank — темп зростання реального ВВП</a></li><li><a href="https://www.imf.org/en/Countries/URY" target="_blank" rel="noopener">International Monetary Fund — сторінка країни Уругвай</a></li><li><a href="https://www.imf.org/external/datamapper/profile/URY" target="_blank" rel="noopener">IMF DataMapper — макроекономічні ряди Уругваю</a></li><li><a href="https://www.bcu.gub.uy/Estadisticas-e-Indicadores/Paginas/estadisticas-publicaciones.aspx" target="_blank" rel="noopener">Banco Central del Uruguay — офіційна статистика та публікації</a></li><li><a href="https://www.gub.uy/instituto-nacional-estadistica/" target="_blank" rel="noopener">Instituto Nacional de Estadística — офіційна статистика Уругваю</a></li><li><a href="https://databank.worldbank.org/source/world-development-indicators" target="_blank" rel="noopener">World Development Indicators — методологія та бази даних</a></li></ol></div></section>
+</main><footer class="site-footer"><div class="container"><span>© <span data-year></span> Вовенко Ліна Анатоліївна</span><a href="../index.html">Про автора</a></div></footer><script src="../script.js"></script></body></html>
